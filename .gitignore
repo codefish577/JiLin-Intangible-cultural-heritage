@@ -1,0 +1,48 @@
+# 以下为 Unity 项目必须忽略的目录和文件
+
+# 第三方插件 / 库（如果你手动安装了插件，需要按需决定是否保留，但通常插件本身应被版本控制，其生成的缓存除外）
+# 下面这些是 Unity 自动生成的缓存、临时文件、IDE 配置文件等，一律忽略
+
+# 编译输出目录
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+
+# 日志文件
+[Ll]ogs/
+*.log
+
+# 内存转储文件
+*.mem
+
+# 生成的 .csproj 和 .sln 文件（它们应由 IDE 自动生成，不应版本控制）
+*.csproj
+*.sln
+*.userprefs
+
+# 操作系统特定文件
+.DS_Store
+Thumbs.db
+
+# Visual Studio 相关
+.vs/
+*.user
+*.suo
+*.swp
+
+# JetBrains Rider / 其他 IDE
+.idea/
+
+# Unity 生成的临时文件
+*.pidb.mdb
+*.pidb
+*.unityproj
+*.pidb
+*.userprefs
+
+# 覆盖 Unity 生成的解决方案文件（确保它们不被提交）
+/[Bb]uild/
+/[Tt]emp/
+/[Uu]ser[Ss]ettings/   # 注意：UserSettings 里有时包含编辑器布局，可以忽略
